@@ -1,0 +1,432 @@
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -10rem;
+  z-index: 40;
+  padding: 0.8rem 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-cream);
+  color: #0c1417;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.page-glow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.glow {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(80px);
+  opacity: 0.55;
+}
+
+.glow-a {
+  top: 4rem;
+  left: -4rem;
+  width: 18rem;
+  height: 18rem;
+  background: rgba(255, 122, 89, 0.22);
+}
+
+.glow-b {
+  top: 28rem;
+  right: -3rem;
+  width: 20rem;
+  height: 20rem;
+  background: rgba(85, 210, 201, 0.16);
+}
+
+.glow-c {
+  bottom: 5rem;
+  left: 35%;
+  width: 22rem;
+  height: 22rem;
+  background: rgba(217, 240, 110, 0.08);
+}
+
+.nav-links > li > a,
+.nav-cta,
+.button,
+.filter-toolbar label,
+.gallery-card,
+.case-card,
+.metric-card,
+.brand-mark {
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    color 180ms ease,
+    opacity 180ms ease;
+}
+
+.nav-links > li > a:hover,
+.nav-links > li > a:focus-visible {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--surface-cream);
+  transform: translateY(-1px);
+}
+
+.nav-cta,
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.9rem 1.2rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid transparent;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-cta,
+.button-primary {
+  color: #0c1417;
+  background: linear-gradient(135deg, var(--accent), var(--accent-3));
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-cta:hover,
+.nav-cta:focus-visible,
+.button:hover,
+.button:focus-visible {
+  transform: translateY(-2px);
+}
+
+.button-secondary {
+  border-color: var(--border);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--surface-cream);
+}
+
+.button-secondary:hover,
+.button-secondary:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.hero-points strong,
+.metric-card h3,
+.case-card h3,
+.sticky-note-card h3,
+.blueprint-card strong,
+.gallery-card figcaption,
+.visit-card h2,
+.visit-card h3 {
+  color: var(--surface-cream);
+}
+
+.scene-panel {
+  position: absolute;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.scene-panel span,
+.metric-label,
+.case-tag,
+.selector-note-kicker,
+.sticky-kicker {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.scene-panel strong {
+  display: block;
+  max-width: 18ch;
+  margin-top: 0.45rem;
+}
+
+.scene-panel-photo {
+  inset: 0 3rem 4rem 0;
+  padding: 2rem;
+  background:
+    linear-gradient(180deg, rgba(7, 16, 20, 0.2), rgba(7, 16, 20, 0.8)),
+    url("https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80") center / cover;
+}
+
+.scene-panel-photo span {
+  color: rgba(246, 244, 239, 0.72);
+}
+
+.scene-panel-note {
+  right: 0;
+  bottom: 5rem;
+  width: min(16rem, 60%);
+  padding: 1.2rem 1.2rem 1.4rem;
+  background: rgba(12, 20, 23, 0.92);
+}
+
+.scene-panel-note::before {
+  content: "";
+  position: absolute;
+  inset: auto 1.2rem 0.85rem;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent), transparent);
+}
+
+.scene-panel-swatch {
+  left: 1rem;
+  bottom: 0;
+  width: min(18rem, 72%);
+  padding: 1rem 1.1rem 1.25rem;
+  background: rgba(246, 244, 239, 0.94);
+  color: #0c1417;
+}
+
+.scene-panel-swatch span,
+.scene-panel-swatch strong {
+  color: inherit;
+}
+
+.swatch-row {
+  display: flex;
+  gap: 0.55rem;
+  margin: 0.8rem 0 0.85rem;
+}
+
+.swatch-row i {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.9rem;
+}
+
+.swatch-row i:nth-child(1) {
+  background: var(--accent);
+}
+
+.swatch-row i:nth-child(2) {
+  background: var(--accent-2);
+}
+
+.swatch-row i:nth-child(3) {
+  background: var(--accent-3);
+}
+
+.metric-card::after,
+.case-card::after,
+.visit-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid transparent;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent) border-box;
+  mask:
+    linear-gradient(#fff 0 0) padding-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.metric-card:hover,
+.case-card:hover,
+.gallery-card:hover,
+.visit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+.metric-label {
+  color: var(--accent-3);
+}
+
+.metric-card p,
+.case-card p,
+.visit-card p,
+.selector-note li,
+.gallery-card figcaption,
+.sticky-note-card p,
+.notes-list li,
+.brief-list li {
+  color: var(--text-muted);
+}
+
+.case-card {
+  flex: 1 1 15rem;
+  min-height: 15rem;
+  padding: 1.3rem;
+}
+
+.case-card .case-tag {
+  margin-bottom: 0.8rem;
+}
+
+[data-tone="warm"] .case-tag {
+  color: var(--accent);
+}
+
+[data-tone="cool"] .case-tag {
+  color: var(--accent-2);
+}
+
+[data-tone="soft"] .case-tag {
+  color: var(--accent-3);
+}
+
+.filter-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+
+.filter-toolbar label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.8rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--surface-cream);
+  cursor: pointer;
+}
+
+#focus-all:checked ~ .filter-toolbar label[for="focus-all"],
+#focus-layout:checked ~ .filter-toolbar label[for="focus-layout"],
+#focus-motion:checked ~ .filter-toolbar label[for="focus-motion"],
+#focus-color:checked ~ .filter-toolbar label[for="focus-color"] {
+  color: #0c1417;
+  background: linear-gradient(135deg, var(--accent-2), var(--accent-3));
+  border-color: transparent;
+}
+
+.selector-note,
+.blueprint-card,
+.sticky-note-card,
+.visit-card {
+  padding: 1.35rem;
+}
+
+.selector-note {
+  position: sticky;
+  top: 7.5rem;
+}
+
+.selector-note::before {
+  content: ">";
+  position: absolute;
+  right: 1.1rem;
+  top: 1rem;
+  font-family: var(--font-mono);
+  color: rgba(255, 255, 255, 0.12);
+  font-size: 2rem;
+}
+
+#focus-layout:checked ~ .selector-stage .case-card:not(.card-layout),
+#focus-motion:checked ~ .selector-stage .case-card:not(.card-motion),
+#focus-color:checked ~ .selector-stage .case-card:not(.card-color) {
+  opacity: 0.34;
+  transform: scale(0.975);
+}
+
+#focus-layout:checked ~ .selector-stage .card-layout,
+#focus-motion:checked ~ .selector-stage .card-motion,
+#focus-color:checked ~ .selector-stage .card-color {
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow: var(--shadow-md);
+}
+
+.gallery-card {
+  padding: 0.8rem;
+  background: rgba(246, 244, 239, 0.98);
+}
+
+.gallery-card figcaption {
+  padding: 0.95rem 0.2rem 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: #1a2b31;
+}
+
+.notes-copy {
+  padding-right: 0.5rem;
+}
+
+.blueprint-card {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03)),
+    rgba(22, 34, 39, 0.9);
+}
+
+.box {
+  display: grid;
+  place-items: center;
+  min-height: 7rem;
+  border-radius: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.margin-box {
+  padding: 1rem;
+  background: rgba(255, 122, 89, 0.14);
+  color: var(--accent-4);
+}
+
+.border-box {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(85, 210, 201, 0.14);
+  color: #c7faf1;
+}
+
+.padding-box {
+  width: 100%;
+  padding: 1rem;
+  background: rgba(217, 240, 110, 0.14);
+  color: #eefab6;
+}
+
+.content-box {
+  width: 100%;
+  min-height: 8rem;
+  background: rgba(246, 244, 239, 0.96);
+  color: #0c1417;
+}
+
+.sticky-note-card {
+  position: sticky;
+  top: 7.5rem;
+  background:
+    linear-gradient(180deg, rgba(255, 122, 89, 0.2), rgba(255, 122, 89, 0.04)),
+    rgba(26, 43, 49, 0.96);
+}
+
+.sticky-kicker {
+  color: var(--accent);
+  margin-bottom: 0.65rem;
+}
+
+.visit-card-secondary {
+  background:
+    linear-gradient(180deg, rgba(85, 210, 201, 0.14), rgba(85, 210, 201, 0.04)),
+    rgba(22, 34, 39, 0.88);
+}
+
+.brief-list {
+  margin: 1rem 0 1.3rem;
+}

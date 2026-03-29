@@ -1,0 +1,30 @@
+:root {
+  --bg: #0c1417;
+  --bg-soft: #121e22;
+  --surface: rgba(22, 34, 39, 0.86);
+  --surface-strong: #1a2b31;
+  --surface-soft: rgba(246, 244, 239, 0.08);
+  --surface-cream: #f6f4ef;
+  --text: #f2f7f4;
+  --text-muted: #bfd0ca;
+  --text-soft: #8ea19a;
+  --accent: #ff7a59;
+  --accent-2: #55d2c9;
+  --accent-3: #d9f06e;
+  --accent-4: #f1d8b5;
+  --border: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --shadow-lg: 0 36px 90px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 24px 48px rgba(0, 0, 0, 0.22);
+  --shadow-sm: 0 16px 28px rgba(0, 0, 0, 0.16);
+  --radius-xl: 34px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+  --font-display: "Syne", "Arial Black", sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --container: min(1120px, calc(100% - 2rem));
+  --section-space: clamp(4.5rem, 8vw, 7rem);
+}

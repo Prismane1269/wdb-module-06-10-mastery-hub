@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cascade Atelier</title>
+    <meta
+      name="description"
+      content="A CSS-first studio microsite demonstrating selectors, pseudo-classes, box model spacing, motion, Flexbox, and responsive media queries."
+    >
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c1417'/%3E%3Cpath d='M45 18c-2.3-1.4-5.6-2.2-9.5-2.2-10 0-16 5.7-16 16.4C19.5 42.4 25.1 48 35 48c4 0 7.1-.8 9.3-2.2v-6.2c-2.5 1.9-5.2 2.8-8.4 2.8-6 0-9.8-3.6-9.8-10.2 0-6.7 3.8-10.4 9.9-10.4 3 0 5.7.9 8.3 2.8z' fill='%23f6f4ef'/%3E%3C/svg%3E"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/variables.css">
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="page-glow" aria-hidden="true">
+      <div class="glow glow-a"></div>
+      <div class="glow glow-b"></div>
+      <div class="glow glow-c"></div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="announcement-bar">
+        <p>Module 06-10 companion build: one polished microsite built with HTML and CSS only.</p>
+      </div>
+
+      <nav class="site-nav container" aria-label="Primary navigation">
+        <a class="brand" href="#top">
+          <span class="brand-mark">CA</span>
+          <span class="brand-copy">
+            <strong>Cascade Atelier</strong>
+            <small>Editorial CSS studio</small>
+          </span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#selector-lab">Selector Lab</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#notes">Field Notes</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+
+        <a class="nav-cta" href="#visit">Book a session</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Selectors to responsive layouts</p>
+            <h1>CSS can feel tactile, cinematic, and precise before JavaScript ever enters the room.</h1>
+            <p class="lede">
+              Cascade Atelier is a concept microsite for a small design studio. It uses layered
+              backgrounds, box-model spacing, pseudo-elements, transitions, transforms, attribute selectors,
+              Flexbox, and media queries to create a portfolio-ready interface from the exact skills in sections 6-10.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#selector-lab">Explore the selector lab</a>
+              <a class="button button-secondary" href="#gallery">See the gallery wall</a>
+            </div>
+
+            <ul class="hero-points" aria-label="Concept highlights">
+              <li><strong>Selectors:</strong> classes, descendants, attributes, and pseudo states.</li>
+              <li><strong>Spacing:</strong> margins, padding, borders, and display choices.</li>
+              <li><strong>Responsive rhythm:</strong> Flexbox rows that wrap cleanly at smaller widths.</li>
+            </ul>
+          </div>
+
+          <div class="hero-scene" aria-hidden="true">
+            <article class="scene-panel scene-panel-photo">
+              <span>Background image</span>
+              <strong>Layered with gradient overlays and soft opacity</strong>
+            </article>
+            <article class="scene-panel scene-panel-note">
+              <span>Hover motion</span>
+              <strong>Buttons and cards lift with transform-based transitions</strong>
+            </article>
+            <article class="scene-panel scene-panel-swatch">
+              <span>Color system</span>
+              <div class="swatch-row">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+              <strong>Warm coral, mineral teal, and soft lime guide the page</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics section" id="work">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">How this project maps to the module</p>
+            <h2>A real-looking website built from the fundamentals you just learned.</h2>
+            <p>
+              Each panel below maps a course concept to a visible interface decision, so the theory feels
+              anchored in a believable studio website instead of isolated sandbox snippets.
+            </p>
+          </div>
+
+          <div class="metric-grid">
+            <article class="metric-card">
+              <span class="metric-label">Selectors</span>
+              <h3>Intentional targeting</h3>
+              <p>Navigation links, filter pills, themed cards, and hover states all rely on clear selector vocabulary.</p>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">Box model</span>
+              <h3>Readable spacing</h3>
+              <p>Padded surfaces, framed image cards, breathing room between sections, and nested blueprint boxes build visual order.</p>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">Useful properties</span>
+              <h3>Motion and depth</h3>
+              <p>Opacity, transforms, transitions, sticky positioning, and layered backgrounds make the site feel finished.</p>
+            </article>
+            <article class="metric-card">
+              <span class="metric-label">Responsive CSS</span>
+              <h3>Flexbox everywhere</h3>
+              <p>The header, button groups, grids, and gallery strip all reflow using Flexbox and media-query adjustments.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="selector-lab section" id="selector-lab">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">CSS-only interaction</p>
+            <h2>Selector Lab</h2>
+            <p>
+              This filter shelf uses hidden radio inputs, labels, `:checked`, sibling combinators, opacity,
+              and transforms to emphasize different card groups without any JavaScript.
+            </p>
+          </div>
+
+          <input class="filter-toggle" type="radio" name="focus-mode" id="focus-all" checked>
+          <input class="filter-toggle" type="radio" name="focus-mode" id="focus-layout">
+          <input class="filter-toggle" type="radio" name="focus-mode" id="focus-motion">
+          <input class="filter-toggle" type="radio" name="focus-mode" id="focus-color">
+
+          <div class="filter-toolbar" role="tablist" aria-label="Selector lab modes">
+            <label for="focus-all">All systems</label>
+            <label for="focus-layout">Layout</label>
+            <label for="focus-motion">Motion</label>
+            <label for="focus-color">Color</label>
+          </div>
+
+          <div class="selector-stage">
+            <aside class="selector-note">
+              <p class="selector-note-kicker">What this demonstrates</p>
+              <ul>
+                <li>Attribute selectors style cards by tone.</li>
+                <li>Pseudo-classes handle hover, focus, and checked states.</li>
+                <li>Sibling selectors let the radios control distant content.</li>
+                <li>Transforms and opacity create emphasis without reflow.</li>
+              </ul>
+            </aside>
+
+            <div class="case-grid">
+              <article class="case-card card-layout" data-tone="warm">
+                <span class="case-tag">Layout</span>
+                <h3>Editorial landing spread</h3>
+                <p>Hero columns, wrapped actions, and layered panels stay balanced from wide screens to narrow phones.</p>
+              </article>
+              <article class="case-card card-motion" data-tone="cool">
+                <span class="case-tag">Motion</span>
+                <h3>Hover choreography</h3>
+                <p>Buttons rise subtly, cards lean forward, and overlays sharpen using transform-friendly transitions.</p>
+              </article>
+              <article class="case-card card-color" data-tone="soft">
+                <span class="case-tag">Color</span>
+                <h3>Token-led palette</h3>
+                <p>Foregrounds, backgrounds, borders, and accents stay coherent because the palette is reused intentionally.</p>
+              </article>
+              <article class="case-card card-layout" data-tone="cool">
+                <span class="case-tag">Layout</span>
+                <h3>Flexible gallery wall</h3>
+                <p>Images wrap into a photo-blog rhythm while captions and borders maintain structure.</p>
+              </article>
+              <article class="case-card card-motion" data-tone="warm">
+                <span class="case-tag">Motion</span>
+                <h3>Interactive calls to action</h3>
+                <p>The hero button uses pseudo-elements, gradients, and an offset hover state to feel tactile.</p>
+              </article>
+              <article class="case-card card-color" data-tone="cool">
+                <span class="case-tag">Color</span>
+                <h3>Depth through overlays</h3>
+                <p>Background images and translucent surfaces prevent the dark theme from feeling flat or heavy.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Photo blog influence</p>
+            <h2>Gallery wall</h2>
+            <p>
+              The gallery borrows the rhythm of the course photo blog exercise: framed images, consistent spacing,
+              and a clean typographic caption system wrapped with Flexbox.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80"
+                alt="Sunlit fabric and studio materials arranged on a work table"
+                loading="lazy"
+              >
+              <figcaption>Material study</figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+                alt="Modern interior with a calm editorial atmosphere"
+                loading="lazy"
+              >
+              <figcaption>Quiet interior</figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80"
+                alt="Creative team discussing layouts around a table"
+                loading="lazy"
+              >
+              <figcaption>Review session</figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                alt="Designer working on a laptop with notebooks nearby"
+                loading="lazy"
+              >
+              <figcaption>Responsive draft</figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80"
+                alt="Architectural texture with strong light and shadow"
+                loading="lazy"
+              >
+              <figcaption>Shadow geometry</figcaption>
+            </figure>
+            <figure class="gallery-card">
+              <img
+                src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80"
+                alt="Minimal studio corner with warm seating and curated decor"
+                loading="lazy"
+              >
+              <figcaption>Warm lounge</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="notes section" id="notes">
+        <div class="container notes-grid">
+          <div class="notes-copy">
+            <div class="section-heading section-heading-tight">
+              <p class="eyebrow">Box model intuition</p>
+              <h2>Field notes from the spacing table</h2>
+            </div>
+            <p>
+              One of the biggest CSS breakthroughs is realizing that layout problems usually come from the box model,
+              not from random browser behavior. Width, borders, padding, margins, display, and normal flow all shape
+              what you actually see on screen.
+            </p>
+            <p>
+              This section turns that idea into a visual artifact: a spacing blueprint framed like a studio deliverable,
+              paired with a sticky note that stays visible while you scroll past the explanation.
+            </p>
+            <ul class="notes-list">
+              <li>Margin controls outside separation.</li>
+              <li>Border frames the element.</li>
+              <li>Padding gives content room to breathe inside the frame.</li>
+              <li>Display mode changes how the box participates in layout.</li>
+            </ul>
+          </div>
+
+          <div class="blueprint-card" aria-label="Box model blueprint">
+            <div class="box margin-box">
+              <span>margin</span>
+              <div class="box border-box">
+                <span>border</span>
+                <div class="box padding-box">
+                  <span>padding</span>
+                  <div class="box content-box">
+                    <strong>content</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="sticky-note-card">
+            <p class="sticky-kicker">Sticky note</p>
+            <h3>Why `position: sticky` matters</h3>
+            <p>
+              Sticky positioning keeps an important panel in view while the surrounding content continues to scroll.
+              It is perfect for side notes, section navigation, or persistent guidance without removing the element from normal flow entirely.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="visit section" id="visit">
+        <div class="container visit-grid">
+          <article class="visit-card">
+            <p class="eyebrow">Responsive navigation</p>
+            <h2>Every section is reachable without a framework or script-driven menu.</h2>
+            <p>
+              On large screens the navigation spreads horizontally. On smaller screens it wraps into a stacked rhythm
+              with the call to action dropping naturally below the links. That is the same responsive reasoning you practice in the module's nav exercise.
+            </p>
+            <a class="button button-primary" href="#top">Back to the top</a>
+          </article>
+
+          <article class="visit-card visit-card-secondary">
+            <p class="eyebrow">Studio brief</p>
+            <h3>What this build proves</h3>
+            <ul class="brief-list">
+              <li>You can design with raw CSS instead of hiding behind a framework.</li>
+              <li>You can combine selectors, spacing, motion, and responsiveness into one coherent page.</li>
+              <li>You can ship a portfolio-worthy microsite using the exact fundamentals from sections 6-10.</li>
+            </ul>
+            <a class="button button-secondary" href="../../index.html">Return to the mastery hub</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>Cascade Atelier. Built as the module 06-10 companion project with HTML and CSS only.</p>
+        <p>Concepts demonstrated: selectors, box model, motion, Flexbox, media queries.</p>
+      </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>

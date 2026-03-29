@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Module 06-10 CSS Mastery Hub</title>
+    <meta
+      name="description"
+      content="An interactive mastery hub for CSS basics, selectors, the box model, useful properties, Flexbox, and responsive design."
+    >
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308161f'/%3E%3Cpath d='M45 18c-2.3-1.4-5.6-2.2-9.5-2.2-10 0-16 5.7-16 16.4C19.5 42.4 25.1 48 35 48c4 0 7.1-.8 9.3-2.2v-6.2c-2.5 1.9-5.2 2.8-8.4 2.8-6 0-9.8-3.6-9.8-10.2 0-6.7 3.8-10.4 9.9-10.4 3 0 5.7.9 8.3 2.8z' fill='%23f8fbf6'/%3E%3C/svg%3E"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="./assets/css/reset.css">
+    <link rel="stylesheet" href="./assets/css/variables.css">
+    <link rel="stylesheet" href="./assets/css/layout.css">
+    <link rel="stylesheet" href="./assets/css/components.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="ambient-layer" aria-hidden="true">
+      <div class="orb orb-a"></div>
+      <div class="orb orb-b"></div>
+      <div class="orb orb-c"></div>
+      <div class="grid-glow"></div>
+    </div>
+
+    <div class="site-shell">
+      <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+        <div class="sidebar-header">
+          <p class="sidebar-kicker">Curriculum Cluster</p>
+          <a class="brand-lockup" href="#hero">
+            <span class="brand-mark">M06-10</span>
+            <span class="brand-copy">
+              <strong>CSS Mastery Hub</strong>
+              <small>Selectors, spacing, motion, and responsive layout</small>
+            </span>
+          </a>
+          <p class="sidebar-note">
+            Transcript transformed into a guided CSS learning system, a project architecture plan,
+            and a finished companion build with no framework shortcuts.
+          </p>
+        </div>
+
+        <div class="sidebar-tools">
+          <label class="search-wrap">
+            <span>Search topics</span>
+            <input
+              id="topicSearch"
+              class="search-input"
+              type="search"
+              placeholder="Try specificity, flex-wrap, rem..."
+              autocomplete="off"
+            >
+          </label>
+          <div class="progress-block" aria-live="polite">
+            <div class="progress-copy">
+              <span>Phase progress</span>
+              <strong id="progressLabel">0% complete</strong>
+            </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <p class="nav-label">Navigate the hub</p>
+          <ul class="nav-list" id="phaseNav"></ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <a class="secondary-link" href="./projects/marathon-mastery-site/index.html">Open companion project</a>
+          <a class="secondary-link" href="./README.md">Read local guide</a>
+        </div>
+      </aside>
+
+      <div class="main-shell">
+        <header class="mobile-bar">
+          <button class="mobile-toggle" id="mobileToggle" type="button" aria-expanded="false" aria-controls="sidebar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span class="sr-only">Toggle navigation</span>
+          </button>
+          <a class="mobile-brand" href="#hero">Module 06-10 CSS Hub</a>
+          <a class="mobile-project-link" href="./projects/marathon-mastery-site/index.html">Project</a>
+        </header>
+
+        <main id="main-content">
+          <section class="hero-banner" id="hero">
+            <div class="hero-copy">
+              <p class="eyebrow">CSS foundations to responsive systems</p>
+              <h1>
+                Build fluency with
+                <span>selectors</span>,
+                <span>the box model</span>,
+                and
+                <span>responsive Flexbox</span>
+                through one guided CSS marathon.
+              </h1>
+              <p class="hero-lede" id="heroLede"></p>
+              <div class="hero-actions">
+                <a class="button button-primary" href="#phase-0">Start with Phase 0</a>
+                <a class="button button-secondary" href="./projects/marathon-mastery-site/index.html">Launch companion project</a>
+              </div>
+            </div>
+
+            <div class="hero-poster" aria-hidden="true">
+              <div class="poster-stack">
+                <div class="poster-card poster-card-a">
+                  <span>Selectors</span>
+                  <strong>Target elements precisely with classes, attributes, and pseudo states</strong>
+                </div>
+                <div class="poster-card poster-card-b">
+                  <span>Box Model</span>
+                  <strong>Control spacing, borders, display modes, and readable proportions</strong>
+                </div>
+                <div class="poster-card poster-card-c">
+                  <span>Responsive Layout</span>
+                  <strong>Compose flexible sections, motion, and mobile-ready navigation</strong>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="overview-strip" id="overviewStrip" aria-label="Module highlights"></section>
+
+          <section class="meta-ribbon">
+            <div class="meta-card">
+              <span>Transcript file</span>
+              <strong>`2. MD(6-10).md`</strong>
+            </div>
+            <div class="meta-card">
+              <span>Course sections</span>
+              <strong>6 to 10</strong>
+            </div>
+            <div class="meta-card">
+              <span>Companion build</span>
+              <strong>Cascade Atelier</strong>
+            </div>
+          </section>
+
+          <div class="phase-sections" id="phaseSections"></div>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>
